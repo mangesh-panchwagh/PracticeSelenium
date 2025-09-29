@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <parameter name="browserName" value="chrome"/>
+    <classes>
+      <class name="testngextentReport.TestClass2">
+        <methods>
+          <include name="generateExtentReports"/>
+          <include name="TestGoogle"/>
+          <include name="tearDown"/>
+          <include name="checkStatus"/>
+          <include name="setup"/>
+          <include name="initializeExtentReports"/>
+        </methods>
+      </class> <!-- testngextentReport.TestClass2 -->
+    </classes>
+  </test> <!-- Test(failed) -->
+  <test thread-count="5" name="Test Google(failed)">
+    <parameter name="browserName" value="firefox"/>
+    <classes>
+      <class name="testngextentReport.TestClass2">
+        <methods>
+          <include name="generateExtentReports"/>
+          <include name="TestGoogle"/>
+          <include name="checkStatus"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="initializeExtentReports"/>
+        </methods>
+      </class> <!-- testngextentReport.TestClass2 -->
+    </classes>
+  </test> <!-- Test Google(failed) -->
+</suite> <!-- Failed suite [Suite] -->
